@@ -1,4 +1,4 @@
-const API = 'https://postgres-backend-t6cx.onrender.com/users';
+const API = 'https://postgres-backend-t6cx.onrender.com';
 
 const usersContainer = document.getElementById('usersContainer');
 
