@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data base Users</title>
+
+    <link rel="stylesheet" href="styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="gradient"></div>
+    <div class="gradient2"></div>
+
+    <main class="dashboard">
+
+        <aside class="sidebar">
+
+            <div class="logo">
+
+                <div class="logo-circle">
+                    <i class="fa-solid fa-database"></i>
+                </div>
+
+                <div>
+                    <h2>Base de Datos</h2>
+                    <p>Administar Usuarios</p>
+                </div>
+
+            </div>
+
+            <div class="welcome-card">
+
+                <span>Data Base-Crud</span>
+
+                <h1>
+                    Administar 
+                    Usuarios
+                </h1>
+
+                <p>
+                    Crear, editar y eliminar usuarios conectados a PostgreSQL.
+                </p>
+
+            </div>
+
+            <form id="userForm" class="form-card">
+
+                <div class="form-header">
+
+                    <h3 id="formTitle">
+                        Crear Usuarios
+                    </h3>
+
+                    <div class="line"></div>
+
+                </div>
+
+                <input type="hidden" id="userId">
+
+                <div class="input-box">
+
+                    <label>Nombre</label>
+
+                    <div class="input-icon">
+
+                        <i class="fa-solid fa-user"></i>
+
+                        <input type="text" id="name" placeholder="Enter a name" required>
+
+                    </div>
+
+                </div>
+
+                <div class="input-box">
+
+                    <label>Gmail</label>
+
+                    <div class="input-icon">
+
+                        <i class="fa-solid fa-envelope"></i>
+
+                        <input type="email" id="email" placeholder="Enter an email" required>
+
+                    </div>
+
+                </div>
+
+                <button class="save-btn" id="submitBtn">
+                    Guardar Usuarios
+                </button>
+
+                <button type="button" class="cancel-btn hidden" id="cancelBtn">
+                    Cancelar
+                </button>
+
+            </form>
+
+        </aside>
+
+        <section class="content">
+
+            <div class="topbar">
+
+                <div>
+
+                    <h2>Users Database</h2>
+
+                    <p>
+                        localhost:3000
+                    </p>
+
+                </div>
+
+                <button class="refresh-btn" id="refreshBtn">
+
+                    <i class="fa-solid fa-rotate"></i>
+
+                    Refrescar
+
+                </button>
+
+            </div>
+
+            <div id="message"></div>
+
+            <div id="usersContainer" class="cards"></div>
+
+        </section>
+
+    </main>
+   
+
+<div class="modal hidden" id="deleteModal">
+
+    <div class="modal-box">
+
+        <div class="modal-icon">
+            <i class="fa-solid fa-trash"></i>
+        </div>
+
+        <h2>Eliminar Usuario</h2>
+
+        <p>
+            ¿Seguro que deseas eliminar este usuario?
+        </p>
+
+        <div class="modal-buttons">
+
+            <button id="cancelDelete" class="cancel-delete">
+                Cancelar
+            </button>
+
+            <button id="confirmDelete" class="confirm-delete">
+                Eliminar
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
