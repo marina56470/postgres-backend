@@ -1,4 +1,4 @@
-const API = 'http://localhost:3000/users';
+const API = 'https://postgres-backend-t6cx.onrender.com/users';
 
 const usersContainer = document.getElementById('usersContainer');
 
@@ -215,7 +215,7 @@ const cancelDeleteBtn = document.getElementById('cancelDelete');
 
 let userToDelete = null;
 
-/* OPEN MODAL */
+
 
 function deleteUser(id){
 
@@ -225,7 +225,7 @@ function deleteUser(id){
 
 }
 
-/* CANCEL */
+
 
 cancelDeleteBtn.addEventListener('click', () => {
 
@@ -233,7 +233,7 @@ cancelDeleteBtn.addEventListener('click', () => {
 
 });
 
-/* CONFIRM DELETE */
+
 
 confirmDeleteBtn.addEventListener('click', async () => {
 
@@ -259,10 +259,9 @@ confirmDeleteBtn.addEventListener('click', async () => {
 
 });
 
-/* REFRESH */
+
 
 refreshBtn.addEventListener('click', getUsers);
 
-/* INIT */
 
 getUsers();
